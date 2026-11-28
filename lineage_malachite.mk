@@ -30,3 +30,11 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# project matrixx
+MATRIXX_MAINTAINER := kamiinarappCI
+TARGET_INCLUDE_MATLOG := true
+TARGET_CUSTOM_UDFPS := true
+WITH_GMS := true
+WITH_BCR := true
+PRODUCT_NO_CAMERA := true
