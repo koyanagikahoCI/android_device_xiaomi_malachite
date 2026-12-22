@@ -11,9 +11,9 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/xiaomi/malachite/device.mk)
 
 # Inherit some common LineageOS stuff.
-$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+$(call inherit-product, vendor/custom/config/common_full_phone.mk)
 
-PRODUCT_NAME := lineage_malachite
+PRODUCT_NAME := ayaka_malachite
 PRODUCT_DEVICE := malachite
 PRODUCT_MANUFACTURER := Xiaomi
 PRODUCT_BRAND := Redmi
@@ -30,3 +30,15 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=$(PRODUCT_SYSTEM_NAME)
 
 PRODUCT_GMS_CLIENTID_BASE := android-xiaomi
+
+# Ayaka stuff.
+AYAKA_MAINTAINER := Kamiinarapp𝘊𝘐
+WITH_GMS := true
+
+# AyakaUI Device Information
+AYAKA_DEVICE_NAME := Malachite
+AYAKA_SOC := Mediatek Dimensity 7300-Ultra
+AYAKA_BATTERY := 5110 mAh
+AYAKA_SCREEN := 6,7-inch Amoled
+AYAKA_REFRESH_RATE := 120 Hz
+AYAKA_STORAGE := UFS 2.2
