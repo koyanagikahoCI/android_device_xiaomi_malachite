@@ -2,8 +2,9 @@
 <manifest>
   <remote name="fmiui" fetch="https://github.com/FMIUI" />
   <remote name="lineage" fetch="https://github.com/LineageOS" />
+  <remote name="kaho" fetch="https://github.com/koyanagikahoCI" />
 
-  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="fmiui" revision="clo" />
+  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="kaho" revision="clo" />
   <!-- vendor branch shinkai: no stock IDisplayService client; CLO builds android.frameworks.displayservice@1.0 from source -->
   <project path="vendor/xiaomi/malachite" name="proprietary_vendor_xiaomi_malachite" remote="fmiui" revision="shinkai" />
   <project path="vendor/malachite-extras" name="vendor_malachite-extras" remote="fmiui" revision="main" />
