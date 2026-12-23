@@ -3,8 +3,9 @@
      Copy to .repo/local_manifests/malachite.xml, then repo sync. -->
 <manifest>
   <remote name="fmiui" fetch="https://github.com/FMIUI/" />
+  <remote name="kaho" fetch="https://github.com/koyanagikahoCI/" />
 
-  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="fmiui" revision="shinkai" />
+  <project path="device/xiaomi/malachite" name="android_device_xiaomi_malachite" remote="kaho" revision="halcyon" />
   <!-- kernel: FMIUI fork (30 Hz AOD panel modules + torch dimming) -->
   <project path="device/xiaomi/malachite-kernel" name="android_device_xiaomi_malachite-kernel" remote="fmiui" revision="lineage-24.0" />
   <!-- haptics: FMIUI fork of LineageOS QTI vibrator HAL (max_ram_effect, click_ram_effect) -->
